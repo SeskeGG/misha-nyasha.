@@ -1,0 +1,44 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Для Миши ❤️</title><style>
+body{margin:0;background:#ffeef8;font-family:sans-serif;display:flex;flex-direction:column;align-items:center;padding:20px;min-height:100vh;cursor:pointer;overflow-x:hidden}
+/* КАРТОЧКИ */
+.card{background:#fff;padding:20px;border-radius:25px;border:3px solid #ff85a1;width:280px;text-align:center;box-shadow:0 10px 20px #ff85a144;margin-bottom:30px;transition:0.8s;position:relative;z-index:2}
+/* ФОТО */
+.pixel-photo{width:100%;border-radius:15px;filter:blur(15px);image-rendering:pixelated;transition:1.5s ease}
+.normal-photo{width:100%;border-radius:15px;margin:10px 0;border:1px solid #ffb3c1}
+/* ВТОРАЯ КАРТОЧКА */
+#card2{opacity:0;transform:translateY(20px);transition:1s;display:block}
+/* МАГИЯ ПРИ НАВЕДЕНИИ */
+.card:hover .pixel-photo {filter:blur(0px)}
+.card:hover + #card2 {opacity:1;transform:translateY(0px)}
+h1{color:#ff4d6d;font-size:1.2rem;margin:5px 0}
+p{color:#d63384;font-size:0.9rem}
+/* ЛЕТАЮЩИЕ СЕРДЕЧКИ */
+.bg-heart {position:fixed;color:#ffb3c1;opacity:0.5;animation:float 6s infinite linear;z-index:1;top:100vh;pointer-events:none}
+@keyframes float {0%{transform:translateY(0) rotate(0deg);opacity:1}100%{transform:translateY(-115vh) rotate(360deg);opacity:0}}
+</style></head>
+<body onclick="var a=document.getElementById('audio'); a.play();">
+
+    <audio id="audio" loop preload="auto">
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="card">
+        <h1>💖 ДЛЯ МИШИ 💖</h1>
+        <img src="image_0.png" class="pixel-photo">
+        <p>Наведи, чтобы проявить...</p>
+        <p style="font-size:0.65rem;color:#ff85a1">Кликни в любом месте, чтобы заиграл Joji 🎵</p>
+    </div>
+
+    <div class="card" id="card2">
+        <h1>С ДНЁМ РОЖДЕНИЯ!</h1>
+        <img src="image_1.png" class="normal-photo">
+        <p>Люблю тебя бесконечно! ✨</p>
+        <span style="font-style:italic;color:#ff4d6d;font-size:0.9rem">Твоя Любимая ❤️</span>
+    </div>
+
+    <div class="bg-heart" style="left:10%;animation-delay:0s">❤️</div>
+    <div class="bg-heart" style="left:40%;animation-delay:2s">💖</div>
+    <div class="bg-heart" style="left:70%;animation-delay:4s">❤️</div>
+    <div class="bg-heart" style="left:85%;animation-delay:1s">💗</div>
+
+</body></html>
